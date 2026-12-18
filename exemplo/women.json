@@ -1,0 +1,56 @@
+[
+  {
+    "name": "Katherine Johnson",
+    "country": "USA",
+    "year": 1962,
+    "field": "orbital mechanics"
+  },
+  {
+    "name": "Valentina Tereshkova",
+    "country": "USSR",
+    "year": 1963,
+    "field": "cosmonaut"
+  },
+  {
+    "name": "Svetlana Savitskaya",
+    "country": "USSR",
+    "year": 1982,
+    "field": "cosmonaut"
+  },
+  {
+    "name": "Sally Ride",
+    "country": "USA",
+    "year": 1983,
+    "field": "astronaut"
+  },
+  {
+    "name": "Mae Jemison",
+    "country": "USA",
+    "year": 1992,
+    "field": "astronaut"
+  },
+  {
+    "name": "Kalpana Chawla",
+    "country": "India/USA",
+    "year": 1997,
+    "field": "astronaut"
+  },
+  {
+    "name": "Liu Yang",
+    "country": "China",
+    "year": 2012,
+    "field": "taikonaut"
+  },
+  {
+    "name": "Christina Koch",
+    "country": "USA",
+    "year": 2019,
+    "field": "astronaut"
+  },
+  {
+    "name": "Jessica Watkins",
+    "country": "USA",
+    "year": 2022,
+    "field": "astronaut"
+  }
+]
